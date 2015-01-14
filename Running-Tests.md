@@ -9,7 +9,7 @@ The necessary libraries for PerfKit tests are installed using the Node Package M
 
   `npm install karma --save-dev`
 
-  `sudo npm install -g karma-cli  // This makes karma globally command-line accessible`
+  `sudo npm install -g karma-cli  // Make karma globally command-line accessible`
 
   `npm install karma-jasmine --save-dev`
 
