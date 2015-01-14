@@ -1,3 +1,3 @@
 Welcome to the PerfKitExplorer wiki!
 
-<Running Tests>
+[[Running Tests]]
