@@ -6,7 +6,7 @@ The PerfKit Explorer client has unit tests run with karma/jasmine.  Once the ins
   `karma start`
 
 ## Environment Setup (client)
-The necessary libraries for PerfKit tests are installed using the Node Package Manager (npm).  You can find an installer for NodeJS at http://nodejs.org/download/.  Once Node is installed, use npm to install the remaining packages in a path outside your project root:
+The necessary libraries for PerfKit client tests are installed using the Node Package Manager (npm).  You can find an installer for NodeJS at http://nodejs.org/download/.  Once Node is installed, use npm to install the remaining packages in a path outside your project root:
 
   `npm install karma --save-dev`
 
@@ -29,8 +29,8 @@ The PerfKit Explorer server has unit and integration tests run with PyTest.  Onc
 
   `py.test`
 
-## Environment Setup (client)
-The necessary libraries for PerfKit tests are installed using PIP (Python Install Package).  You can find installation instructions for PIP at https://pip.pypa.io/en/latest/installing.html.  Once PIP is installed, use it to install the remaining packages (_any folder will do -- pip packages are installed under usr/local/bin_):
+## Environment Setup (server)
+The necessary libraries for PerfKit server tests are installed using PIP (Python Install Package).  You can find installation instructions for PIP at https://pip.pypa.io/en/latest/installing.html.  Once PIP is installed, use it to install the remaining packages (_any folder will do -- pip packages are installed under usr/local/bin_):
 
   `sudo pip install pytest`
 
