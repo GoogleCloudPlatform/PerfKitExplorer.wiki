@@ -30,7 +30,7 @@ The PerfKit Explorer server has unit and integration tests run with PyTest.  Onc
   `py.test`
 
 ## Environment Setup (server)
-The necessary libraries for PerfKit server tests are installed using PIP (Python Install Package).  You can find installation instructions for PIP at https://pip.pypa.io/en/latest/installing.html.  Once PIP is installed, use it to install the remaining packages (_any folder will do -- pip packages are installed under usr/local/bin_):
+The necessary libraries for PerfKit server tests are installed using [pip](https://pip.pypa.io/).  You can find installation instructions for pip at https://pip.pypa.io/en/latest/installing.html.  Once pip is installed, use it to install the remaining packages:
 
   `sudo pip install pytest`
 
@@ -44,7 +44,7 @@ The necessary libraries for PerfKit server tests are installed using PIP (Python
     
   `sudo pip install jinja2`
 
-Next, we need to alter our PYTHONPATH to include AppEngine libraries.  One way to accomplish this is editing your ~/.bashrc or ~/.bash_profile file with the following entries.  Otherwise, use the method of your choice to add the paths noted below:
+Next, we need to alter our `PYTHONPATH` to include AppEngine libraries.  One way to accomplish this is editing your `~/.bashrc` or `~/.bash_profile` file with the following entries.  Otherwise, use the method of your choice to add the paths noted below:
 
   `export PYTHONPATH=$PYTHONPATH:/usr/local/google_appengine`
 
@@ -66,17 +66,17 @@ Navigate to the /server folder in your project root, and create a new virtualenv
 
   `cd server`
 
-  `virtualenv activate`
+  `virtualenv venv`
 
-You can activate your virtual environment from the /server folder with the following command:
+You can activate your virtual environment from the `server` folder with the following command:
 
-  `source activate/bin/activate`
+  `source venv/bin/activate`
 
 You will see (activate) at the beginning of your shell prompt, ex:
 
-  `(activate)johndoe-devbox:server johndoe$ 
+  `(venv)johndoe-devbox:server johndoe$ 
 
-Finally, navigate to the /server/perfkit folder and run tests:
+Finally, navigate to the `server/perfkit` folder and run tests:
 
   `cd perfkit`
 
