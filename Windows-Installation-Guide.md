@@ -4,7 +4,7 @@
 PerfKit is a service & web front end for composing queries and dashboards, and sharing the results.
 
 Note the installation instructions below are based on using a Google Cloud Platform Compute instance, using the Windows Server image. Instructions for platform installation may vary depending on your operating system and patch levels.
-
+[foo](http://foo)
 ## Set up your workstation
 ***
 
