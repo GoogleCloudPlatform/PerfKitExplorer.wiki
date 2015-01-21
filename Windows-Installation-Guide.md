@@ -24,9 +24,9 @@ Note the installation instructions below are based on using a Google Cloud Platf
 
 6. Install the [Google App Engine SDK for Python](https://cloud.google.com/appengine/downloads).
 
-   * note: You will need to add the App Engine SDK to your PATH so that you can find appcfg.py.
+   * note: The Google App Engine SDK for Windows has a UI as well as a command-line interface (CLI) that can be used to manage, launch and deploy applications.  If you are going to use the CLI for deploying the app, you will need to add the App Engine SDK to your PATH so that you can find appcfg.py.
 
-7. Create a root folder for your source code (i.e.: `~/projects`) and navigate to it.
+7. Create a root folder for your source code (i.e.: `%HOMEPATH%\Projects`) and navigate to it.
 
 8. Create a GitHub account at http://www.github.com.
 
@@ -38,7 +38,7 @@ Note the installation instructions below are based on using a Google Cloud Platf
    PerfKit Explorer will download.
    Your projects folder will contain:
 
-         (projects)
+         (Projects)
            PerfKitExplorer
              bin
              client
@@ -88,7 +88,7 @@ Compile and Deploy PerfKit Explorer
 
 1. Navigate to the PerfKitExplorer directory:
 
-         cd ~/projects/PerfKitExplorer
+         cd %HOMEPATH%\Projects\PerfKitExplorer
 
 2. Modify the `app.yaml` file so that the application name matches the project id you created in
    the 'Create the App Engine project' step, and the version string is set appropriately. For example:
@@ -96,26 +96,18 @@ Compile and Deploy PerfKit Explorer
          application: perfkit-explorer-demo
          version: beta
 
-3. Modify the `config/data_source_config.json` so that the production tags are
-   appropriate for the repository you created in the previous step. For example:
-
-         project_id: perfkit-explorer-demo
-         project_name: perfkit-samples
-         samples-mart: perfkit-samples.samples_mart
-         analytics-key: UA-12345
-
 4. Compile the application.
 
          compile.cmd
 
-5. You will now find a `~/projects/PerfKitExplorer/deploy` folder. Navigate to it.
+5. You will now find a `%HOMEPATH%\Projects\PerfKitExplorer\deploy` folder.
 
 6. Deploy PerfKit Explorer to App Engine.
 
-         appcfg.py --oauth2 update .
+         appcfg.py --oauth2 update deploy
 
 7. By default the application will be deployed to a build/version specific to
-   your client. For example, with the following values:
+   your client. For example, with the following `app.yaml` values:
 
          version: 15
          application: MYPERFKIT
