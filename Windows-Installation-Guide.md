@@ -8,8 +8,7 @@ Note the installation instructions below are based on using a Google Cloud Platf
 ***
 
 1. Install the Python 2.7 SDK:
-
-         [https://www.python.org/downloads/release/python-279/](https://www.python.org/downloads/release/python-279/)
+   [https://www.python.org/downloads/release/python-279/](https://www.python.org/downloads/release/python-279/)
 
 2. Install the Java 7 SDK:
 
