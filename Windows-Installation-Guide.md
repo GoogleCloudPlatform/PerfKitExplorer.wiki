@@ -4,13 +4,12 @@
 PerfKit is a service & web front end for composing queries and dashboards, and sharing the results.
 
 Note the installation instructions below are based on using a Google Cloud Platform Compute instance, using the Windows Server image. Instructions for platform installation may vary depending on your operating system and patch levels.
-[foo](http://foo)
 ## Set up your workstation
 ***
 
 1. Install the Python 2.7 SDK:
 
-         [https://www.python.org/downloads/release/python-279/]
+         [https://www.python.org/downloads/release/python-279/](https://www.python.org/downloads/release/python-279/)
 
 2. Install the Java 7 SDK:
 
