@@ -7,21 +7,13 @@ Note the installation instructions below are based on using a Google Cloud Platf
 ## Set up your workstation
 ***
 
-1. Install the Python 2.7 SDK:
-   
-   [https://www.python.org/downloads/release/python-279/](https://www.python.org/downloads/release/python-279/)
+1. Install the [Python 2.7 SDK](https://www.python.org/downloads/release/python-279/)
 
-2. Install the Java 7 SDK:
+2. Install the [Java 7 SDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
 
-         sudo apt-get install openjdk-7-jdk
+3. Install [Git](http://www.git-scm.com/download/win)
 
-3. Install Git:
-
-         [http://www.git-scm.com/download/win]
-
-4. Install the [Google Cloud SDK](https://developers.google.com/cloud/sdk/):
-
-         curl https://sdk.cloud.google.com | bash
+4. Install the [Google Cloud SDK](https://cloud.google.com/sdk/)
 
    * note: Choose "Python & PHP" from the languages options.
    * note: Restart your shell after installing gcloud to initialize the relevant paths.
@@ -61,7 +53,7 @@ Note the installation instructions below are based on using a Google Cloud Platf
 
 Create the App Engine project
 =============================
-1. Create a Google Cloud project at https://console.developers.google.com/project.
+1. Create a [Google Cloud project](https://console.developers.google.com/project).
 2. Under the API's tab, enable the BigQuery service.
 
 Create the BigQuery repository
@@ -114,7 +106,7 @@ Compile and Deploy PerfKit Explorer
 
 4. Compile the application.
 
-         bash compile.sh
+         compile.cmd
 
 5. You will now find a `~/projects/PerfKitExplorer/deploy` folder. Navigate to it.
 
