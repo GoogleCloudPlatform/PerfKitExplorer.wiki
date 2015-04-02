@@ -1,4 +1,5 @@
 Welcome to the PerfKitExplorer wiki!
 
-[[Windows Installation Guide]]
-[[Running Tests]]
+* [[Windows Installation Guide]]
+* [[Troubleshooting]]
+* [[Running Tests]]
