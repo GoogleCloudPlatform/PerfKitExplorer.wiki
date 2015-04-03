@@ -1,9 +1,5 @@
 # Client Tests
-The PerfKit Explorer client has unit tests run with karma/jasmine.  Once the installation requirements are completed, tests can be run with the following commands (from the project root folder):
-
-  `cd client`
-
-  `karma start`
+The PerfKit Explorer client has unit tests run with karma/jasmine.
 
 ## Environment Setup (client)
 The necessary libraries for PerfKit client tests are installed using the Node Package Manager (npm).  You can find an installer for NodeJS at http://nodejs.org/download/.  Once Node is installed, use npm to install the remaining packages in a path outside your project root:
@@ -14,6 +10,14 @@ The necessary libraries for PerfKit client tests are installed using the Node Pa
     npm install -save-dev \
         karma karma-jasmine karma-closure karma-chrome-launcher \
         karma-jasmine-html-reporter karma-ng-html2js-preprocessor
+
+## Running tests (client)
+
+Once the installation requirements are completed, tests can be run with the following commands (from the project root folder):
+
+    cd ~/projects/PerfKitExplorer
+    cd client
+    ~/projects/karma/node_modules/karma/bin/karma start
 
 # Server Tests
 The PerfKit Explorer server has unit and integration tests run with PyTest.  Once the installation requirements are completed, tests can be run with the following commands (from the project root folder):
