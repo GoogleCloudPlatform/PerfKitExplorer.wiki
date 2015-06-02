@@ -7,7 +7,7 @@ The necessary libraries for PerfKit client tests are installed using the Node Pa
     mkdir ~/projects/karma
     cd ~/projects/karma
     sudo npm install -g karma-cli
-    npm install -save-dev \
+    npm install --save-dev \
         karma karma-jasmine karma-closure karma-chrome-launcher \
         karma-jasmine-html-reporter karma-ng-html2js-preprocessor
 
