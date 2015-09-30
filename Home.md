@@ -1,5 +1,8 @@
 Welcome to the PerfKitExplorer wiki!
 
+Public Demo (Dashboard create/save and custom query disabled)
+* https://perfkit-explorer.appspot.com/explore?dashboard=5714163003293696
+
 Installation documentation:
 * [README.md](https://github.com/GoogleCloudPlatform/PerfKitExplorer/blob/master/README.md) - Linux and general instructions
 * [[Windows Installation Guide]] - Windows-specific notes
