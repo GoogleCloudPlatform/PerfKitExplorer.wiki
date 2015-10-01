@@ -1,7 +1,7 @@
 Enabling JavaScript debugging
 =============================
 
-By default, the server deploys minified JavaScript code which makes debugging in Chrome Inspector or similar tools difficult. You can switch to the original source by adding '&debug=1' to the URL.
+By default, the server deploys minified JavaScript code which makes debugging in Chrome Inspector or similar tools difficult. You can switch to the original source by adding `&debug=1` to the URL.
 
 You can make debug mode active by default by setting the PKE_DEBUG variable in the server environment:
 
