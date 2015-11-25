@@ -12,6 +12,7 @@ User documentation:
 * [[Troubleshooting]]
 
 Developer documentation:
+* [JSON Schemas - Dashboard, Container and Widget](https://docs.google.com/document/d/1xHe6Xa_WOz6TKkag8l3bUlVbAc2tKjfoT-kk5J7-mlk/edit)
 * [[Running Tests]]
 
 Other resources:
