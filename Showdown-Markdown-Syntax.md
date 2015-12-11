@@ -1,3 +1,5 @@
+PerfKit Explorer supports Showdown, a Markdown to HTML converter written in JavaScript.  To learn more, visit https://github.com/showdownjs/showdown.
+
 # Paragraphs
 
 Paragraphs in Markdown are just one or more lines of consecutive text followed by one or more blank lines.
@@ -133,14 +135,13 @@ Then, anywhere in the document (usually at the end), you define your link label 
 
     [id]: http://example.com/  "Optional Title Here"
 
-
 [atx]: http://www.aaronsw.com/2002/atx/intro
 
 
 
 # Tables
 
-Tables aren't part of the core Markdown spec, but they are part of GFM and Showdown supports them by turning on the flag `tables`.
+Tables aren't part of the core Markdown spec, but they are part of GFM and Showdown supports them.
 
 ```
 | Tables        | Are           | Cool  |
