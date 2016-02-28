@@ -8,7 +8,7 @@ Installation documentation:
 * [[Windows Installation Guide]] - Windows-specific notes
 
 User documentation:
-* [Dashboard Parameters](https://docs.google.com/presentation/d/1av3wxLiwEzFbwCnoyBDQ1cgnMpzL85Lza7mtY2JmbZ0/view) presentation
+* [[Dashboard Parameters - Video Script]]
 * [[Troubleshooting]]
 
 Developer documentation:
